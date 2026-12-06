@@ -14,7 +14,7 @@ export const projectData = [
         description:
             "This is an money management application that handles multiple bank accounts",
         technologies: ["Vite", "React", "Express", "Node.js", "MySQL"],
-        livePreview: "https://pesso.vercel.app/dashboard/overview",
+        livePreview: "https://pesso.onrender.com",
         caseStudy: "#",
         sourceCode: "https://github.com/AmaraU/Pesso",
         image: "/assets/images/pesso.png",
@@ -43,7 +43,8 @@ export const projectData = [
         description:
             "This is a web application that identifies and calculates VAT collected based on daily transactions",
         technologies: ["React", "Vite", "Chart-js", "Node"],
-        livePreview: "https://firs-vat-collector.vercel.app/signin",
+        // livePreview: "https://firs-vat-collector.vercel.app/signin",
+        livePreview: "https://github.com/AmaraU/VAT_Collector",
         sourceCode: "https://github.com/AmaraU/VAT_Collector"
     },
     {
@@ -64,14 +65,14 @@ export const projectData = [
     //     livePreview: "https://kuleanpay.vercel.app/",
     //     sourceCode: "https://github.com/AmaraU/kuleanPay"
     // },
-    // {
-    //     title: "FifthLab Landing Page",
-    //     image: "/assets/images/fifthl.png",
-    //     description:
-    //         "This is a WIP to revamp the existing company website.",
-    //     technologies: ["React", "Vite", "CSS", "HTML"],
-    //     livePreview: "https://fifthlab-lp.vercel.app/",
-    //     sourceCode: "https://github.com/AmaraU/landing-page"
-    // }
+    {
+        title: "FifthLab Landing Page",
+        image: "/assets/images/fifthl.png",
+        description:
+            "This is a WIP to revamp the existing company website.",
+        technologies: ["React", "Vite", "CSS", "HTML"],
+        livePreview: "https://thefifthlab.com/",
+        // sourceCode: "https://github.com/AmaraU/landing-page"
+    }
 
 ];

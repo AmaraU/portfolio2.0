@@ -7,7 +7,7 @@ export const projectData = [
         livePreview: "https://main.d2a0vdb4w3k11f.amplifyapp.com/",
         caseStudy: "#",
         sourceCode: "https://github.com/GigaPixelViewer/amplify-gigapixel-viewer",
-        image: "/assets/images/whale1.png",
+        image: "public/assets/images/whale1.png",
     },
     {
         title: "Pesso",

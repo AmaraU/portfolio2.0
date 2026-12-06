@@ -72,7 +72,7 @@ export const projectData = [
             "This is a WIP to revamp the existing company website.",
         technologies: ["React", "Vite", "CSS", "HTML"],
         livePreview: "https://thefifthlab.com/",
-        // sourceCode: "https://github.com/AmaraU/landing-page"
+        sourceCode: "https://thefifthlab.com/"
     }
 
 ];

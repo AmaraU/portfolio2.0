@@ -78,6 +78,7 @@ export const Projects = () => {
                                     width={1200}
                                     height={600}
                                     priority
+                                    unoptimized
                                 />
                             </div>
                         </div>
